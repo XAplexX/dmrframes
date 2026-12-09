@@ -28,3 +28,13 @@
 - The follow ask is in-scene (sticky note "FOLLOW FOR PART N+1"). No copyrighted characters or logos. No "send them this" line.
 - Instagram caption: at most 5 hashtags. TikTok caption: short.
 - Avoid anything Instagram may flag.
+
+## STORY ARC — PART 12 IS THE LAST PART (the creator decided this on 9 Dec; do not forget)
+- Part 9 posts Fri 11 Dec 10:00. Mt. Gox collapses and the vote's consequences play out.
+- Part 10 posts Mon 14 Dec 10:00. Danny confronts Leo; reveal who Danny really is.
+- Part 11 posts Thu 17 Dec 10:00. The final big choice (last A/B vote).
+- Part 12 posts Mon 21 Dec 10:00. FINALE: no new vote. Back in 2026: what it all changed. The payoff points viewers to Part 1 on the profile, and it ends with a teaser for the new story.
+- Votes still steer each part, but the story must land its ending in Part 12.
+- Safety valve: if Part 9 performs worse than Part 8, tighten the arc (Part 11 can become the finale). Ask the creator before changing the finale number.
+- Tue 15 Dec: pitch 3 new story ideas to the creator (same winning format: a "back in time with future knowledge" twist plus a money or history hook in the first second, each part understandable on its own). The creator picks one.
+- The new story's Part 1 posts Mon 28 Dec 10:00 (skip Christmas week); production is Sun 27 Dec 13:00. Same approval rule.
