@@ -1,0 +1,402 @@
+{
+ "lines": {
+  "L1": {
+   "start": 0.0,
+   "end": 6.928,
+   "segs": [
+    {
+     "cap": "We bought *Bitcoin for one cent.*",
+     "t0": 0.099,
+     "t1": 2.166
+    },
+    {
+     "cap": "Then the exchange said:",
+     "t0": 2.186,
+     "t1": 3.349
+    },
+    {
+     "cap": "*\"that never happened.\"*",
+     "t0": 3.369,
+     "t1": 4.81
+    },
+    {
+     "cap": "And Danny made his *biggest mistake yet.*",
+     "t0": 4.83,
+     "t1": 6.986
+    }
+   ]
+  },
+  "C1": {
+   "start": 7.178,
+   "end": 17.231,
+   "segs": [
+    {
+     "cap": "*June 19th, 2011.*",
+     "t0": 0.099,
+     "t1": 2.375
+    },
+    {
+     "cap": "*5:15* in the evening.",
+     "t0": 2.395,
+     "t1": 4.114
+    },
+    {
+     "cap": "Someone started selling",
+     "t0": 4.134,
+     "t1": 5.157
+    },
+    {
+     "cap": "*hundreds of thousands* of Bitcoin at once.",
+     "t0": 5.177,
+     "t1": 7.801
+    },
+    {
+     "cap": "Within minutes,",
+     "t0": 7.821,
+     "t1": 8.566
+    },
+    {
+     "cap": "the price hit *one cent.*",
+     "t0": 8.586,
+     "t1": 10.117
+    }
+   ]
+  },
+  "B1": {
+   "start": 17.431,
+   "end": 23.725,
+   "segs": [
+    {
+     "cap": "I was *ready.*",
+     "t0": 0.099,
+     "t1": 1.192
+    },
+    {
+     "cap": "I bought *every Bitcoin I could.*",
+     "t0": 1.212,
+     "t1": 3.07
+    },
+    {
+     "cap": "*300,000* of them.",
+     "t0": 3.09,
+     "t1": 4.74
+    },
+    {
+     "cap": "For *$3,000.*",
+     "t0": 4.76,
+     "t1": 6.29
+    }
+   ]
+  },
+  "D1": {
+   "start": 23.925,
+   "end": 30.922,
+   "segs": [
+    {
+     "cap": "Dad asked *how much I spent.*",
+     "t0": 0.169,
+     "t1": 2.097
+    },
+    {
+     "cap": "I said: *\"$3,000.\"*",
+     "t0": 2.117,
+     "t1": 4.253
+    },
+    {
+     "cap": "He said:",
+     "t0": 4.273,
+     "t1": 4.949
+    },
+    {
+     "cap": "*\"That's the cheapest thing*",
+     "t0": 4.969,
+     "t1": 5.923
+    },
+    {
+     "cap": "*you've ever bought.\"*",
+     "t0": 5.943,
+     "t1": 7.056
+    }
+   ]
+  },
+  "T1": {
+   "start": 31.172,
+   "end": 38.996,
+   "segs": [
+    {
+     "cap": "Then the exchange *shut down.*",
+     "t0": 0.099,
+     "t1": 1.888
+    },
+    {
+     "cap": "For *a whole week.*",
+     "t0": 1.908,
+     "t1": 3.349
+    },
+    {
+     "cap": "And when it came back,",
+     "t0": 3.369,
+     "t1": 4.67
+    },
+    {
+     "cap": "*every trade* from the crash",
+     "t0": 4.69,
+     "t1": 5.818
+    },
+    {
+     "cap": "was *cancelled.*",
+     "t0": 5.838,
+     "t1": 6.827
+    },
+    {
+     "cap": "*Including mine.*",
+     "t0": 6.847,
+     "t1": 7.89
+    }
+   ]
+  },
+  "F1": {
+   "start": 39.246,
+   "end": 48.668,
+   "segs": [
+    {
+     "cap": "And here's the *crazy part.*",
+     "t0": 0.139,
+     "t1": 1.749
+    },
+    {
+     "cap": "We still had our *150,000 Bitcoin*",
+     "t0": 1.769,
+     "t1": 4.183
+    },
+    {
+     "cap": "from the basement.",
+     "t0": 4.203,
+     "t1": 5.47
+    },
+    {
+     "cap": "That November,",
+     "t0": 5.49,
+     "t1": 6.27
+    },
+    {
+     "cap": "Bitcoin fell to *$2.*",
+     "t0": 6.29,
+     "t1": 8.149
+    },
+    {
+     "cap": "Everyone said *it was dead.*",
+     "t0": 8.169,
+     "t1": 9.49
+    }
+   ]
+  },
+  "G1": {
+   "start": 48.918,
+   "end": 60.648,
+   "segs": [
+    {
+     "cap": "We *didn't sell.*",
+     "t0": 0.099,
+     "t1": 1.61
+    },
+    {
+     "cap": "In *April 2013,*",
+     "t0": 1.63,
+     "t1": 3.383
+    },
+    {
+     "cap": "Bitcoin hit *over $260.*",
+     "t0": 3.403,
+     "t1": 6.027
+    },
+    {
+     "cap": "In *November,*",
+     "t0": 6.047,
+     "t1": 6.862
+    },
+    {
+     "cap": "*over a thousand.*",
+     "t0": 6.882,
+     "t1": 8.149
+    },
+    {
+     "cap": "Our Bitcoin was worth",
+     "t0": 8.169,
+     "t1": 9.123
+    },
+    {
+     "cap": "*over $150 million.*",
+     "t0": 9.143,
+     "t1": 11.786
+    }
+   ]
+  },
+  "K1": {
+   "start": 60.898,
+   "end": 69.216,
+   "segs": [
+    {
+     "cap": "Then *Danny posted again.*",
+     "t0": 0.169,
+     "t1": 1.888
+    },
+    {
+     "cap": "A *screenshot* of his account,",
+     "t0": 1.908,
+     "t1": 3.244
+    },
+    {
+     "cap": "on the *same exchange.*",
+     "t0": 3.264,
+     "t1": 4.74
+    },
+    {
+     "cap": "*200,000 Bitcoin.*",
+     "t0": 4.76,
+     "t1": 6.757
+    },
+    {
+     "cap": "*All of it,*",
+     "t0": 6.777,
+     "t1": 7.418
+    },
+    {
+     "cap": "just sitting there.",
+     "t0": 7.438,
+     "t1": 8.377
+    }
+   ]
+  },
+  "Z1": {
+   "start": 69.466,
+   "end": 81.27,
+   "segs": [
+    {
+     "cap": "And I knew *what Danny didn't.*",
+     "t0": 0.03,
+     "t1": 2.131
+    },
+    {
+     "cap": "In *February 2014,*",
+     "t0": 2.151,
+     "t1": 4.218
+    },
+    {
+     "cap": "*Mt. Gox would collapse.*",
+     "t0": 4.238,
+     "t1": 5.888
+    },
+    {
+     "cap": "And *850,000 Bitcoin*",
+     "t0": 5.908,
+     "t1": 8.01
+    },
+    {
+     "cap": "would *disappear.*",
+     "t0": 8.03,
+     "t1": 9.331
+    },
+    {
+     "cap": "Either Danny *forgot\u2026*",
+     "t0": 9.351,
+     "t1": 10.931
+    },
+    {
+     "cap": "or *it's a trap.*",
+     "t0": 10.951,
+     "t1": 11.856
+    }
+   ]
+  },
+  "V1": {
+   "start": 81.67,
+   "end": 92.287,
+   "segs": [
+    {
+     "cap": "So.",
+     "t0": 0.099,
+     "t1": 0.775
+    },
+    {
+     "cap": "A: *warn Danny,*",
+     "t0": 0.795,
+     "t1": 2.166
+    },
+    {
+     "cap": "and *save his Bitcoin.*",
+     "t0": 2.186,
+     "t1": 3.697
+    },
+    {
+     "cap": "B: *say nothing,*",
+     "t0": 3.717,
+     "t1": 5.088
+    },
+    {
+     "cap": "and let Danny *lose everything.*",
+     "t0": 5.108,
+     "t1": 7.036
+    },
+    {
+     "cap": "Comment *A or B.*",
+     "t0": 7.056,
+     "t1": 8.497
+    },
+    {
+     "cap": "The most-liked comment",
+     "t0": 8.517,
+     "t1": 9.401
+    },
+    {
+     "cap": "decides *Part 9.*",
+     "t0": 9.421,
+     "t1": 10.673
+    }
+   ]
+  }
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   7.128
+  ],
+  "crash": [
+   7.128,
+   17.381
+  ],
+  "buy": [
+   17.381,
+   23.875
+  ],
+  "dad": [
+   23.875,
+   31.122
+  ],
+  "cancel": [
+   31.122,
+   39.196
+  ],
+  "dead": [
+   39.196,
+   48.868
+  ],
+  "moon": [
+   48.868,
+   60.848
+  ],
+  "danny": [
+   60.848,
+   69.416
+  ],
+  "trap": [
+   69.416,
+   81.57
+  ],
+  "vote": [
+   81.57,
+   94.487
+  ]
+ },
+ "T": 94.487
+}

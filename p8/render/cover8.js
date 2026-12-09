@@ -1,0 +1,11 @@
+const { createCanvas, GlobalFonts } = require("@napi-rs/canvas");
+const fs = require("fs"); const F = "/home/claude/p8/fonts/";
+for (const w of ["400", "600", "700", "800"]) GlobalFonts.registerFromPath(F + `Poppins-${w}.ttf`, "Poppins");
+GlobalFonts.registerFromPath("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", "DejaVu Sans Mono");
+const K = require("./kit"); const { coverFrame } = require("./scenes");
+const cv = createCanvas(1080, 1920), c = cv.getContext("2d");
+c.save(); coverFrame(c); c.restore();
+c.textAlign = "center"; c.textBaseline = "middle"; c.font = "800 58px Poppins"; c.lineJoin = "round"; c.lineWidth = 12; c.strokeStyle = "#0c0a18";
+c.strokeText("…THEN IT GOT CANCELLED", 540, 1360); c.fillStyle = "#ff5a64"; c.fillText("…THEN IT GOT CANCELLED", 540, 1360);
+c.font = "bold 34px Poppins"; const pt = "BACK TO 1986 · PART 8"; const pw = c.measureText(pt).width + 56; K.rr(c, 540 - pw / 2, 1560, pw, 56, 28); c.fillStyle = "#3a2c4e"; c.fill(); c.fillStyle = "#fff"; c.fillText(pt, 540, 1589);
+fs.writeFileSync(process.argv[2], cv.toBuffer("image/png"));
