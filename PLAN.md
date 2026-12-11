@@ -56,7 +56,8 @@
 - The most-liked comment on Part 12 picks the series. Read that vote on Sun 27 Dec 13:00, then produce the winner's Part 1 for Mon 28 Dec 10:00 (same approval rule).
 - Part 12's caption and pinned comment should present both options clearly. Make it a hype moment: "You decide what I make next."
 
-## RETENTION HOOKS (creator approved 11 Dec, from Part 10 on)
+## RETENTION HOOKS: TEST ON PART 10 ONLY (creator decided 11 Dec)
 - First frame: under the big standalone hook, add a small SPECIFIC ending tease. Example: "(his real name is at the end 👀)". Never a generic "wait for the end", and the promise must be truly paid off at the end.
 - Mid-video re-hooks at the ~30–40 s drop-off point (Part 9 average watch was 0:35 of 1:32): on-screen "But that's not even the crazy part…", a quick flash-forward to the ending moment, or a "3 weeks later…" jump. Use 1–2 per video.
-- Compare each part's average watch time against Part 9 (0:35). Keep what raises it.
+- This is a TEST on Part 10 only. About 48 h after Part 10 posts, compare it with Part 9 at the same age: average watch time (Part 9 was 0:35), the share still watching at 35 s (TikTok retention), skip rate, and views.
+- Report the result to the creator and let them decide whether Parts 11+ keep the hooks. Do NOT add them to Part 11 unless the creator says yes.
