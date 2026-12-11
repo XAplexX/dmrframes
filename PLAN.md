@@ -40,7 +40,7 @@
 - The new story's Part 1 posts Mon 28 Dec 10:00 (skip Christmas week); production is Sun 27 Dec 13:00. Same approval rule.
 
 ## FIRST-HOUR REPLIES (creator asked on 11 Dec)
-- For every new part, when scheduling the Metricool posts, also schedule send_later check-ins at +15, +30 and +45 minutes after the post time.
+- For every new part, when scheduling the Metricool posts, also create one-shot scheduled tasks (create_trigger with run_once_at, NOT send_later, so they run on automatic approval) at +15, +30 and +45 minutes after the post time, using the prompt in firsthour_prompt.txt.
 - Each check-in replies to EVERY new comment on Instagram and TikTok, using the Google Drive reply log with claim-before-reply.
 - Then the hourly task (:51) takes over, and it answers everything for the first 3 hours.
 - Also schedule a +7-minute check that the post actually went live.
