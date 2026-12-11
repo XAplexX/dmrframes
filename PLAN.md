@@ -36,7 +36,7 @@
 - Part 12 posts Mon 21 Dec 10:00. FINALE: no new vote. Back in 2026: what it all changed. The payoff points viewers to Part 1 on the profile, and it ends with a teaser for the new story.
 - Votes still steer each part, but the story must land its ending in Part 12.
 - Safety valve: if Part 9 performs worse than Part 8, tighten the arc (Part 11 can become the finale). Ask the creator before changing the finale number.
-- Tue 15 Dec: pitch 3 new story ideas to the creator (same winning format: a "back in time with future knowledge" twist plus a money or history hook in the first second, each part understandable on its own). The creator picks one.
+- Tue 15 Dec: confirm the 2 next-series options for the Part 12 finale vote with the creator (see below).
 - The new story's Part 1 posts Mon 28 Dec 10:00 (skip Christmas week); production is Sun 27 Dec 13:00. Same approval rule.
 
 ## FIRST-HOUR REPLIES (creator asked on 11 Dec)
@@ -48,3 +48,10 @@
 ## WINDSOR CACHE NOTE (found 11 Dec)
 - Instagram comment reads can be hours old.
 - Filters do NOT bust the cache. The options argument does: read three times, with {"media_relationship":"owned"}, with {"media_relationship":["owned"]}, and with no options, then merge.
+
+## PART 12 FINALE VOTE = NEXT SERIES (creator decided 11 Dec)
+- Part 12 still has no story vote. Its final A/B vote is: which series comes next.
+- Candidates: A) "Back to 2010" (woke up in 2010 with a 2026 brain; Bitcoin was 8 cents) vs B) "Texts from 2036" (my phone gets texts from my future self).
+- Confirm or adjust the two options with the creator on Tue 15 Dec, using the latest stats.
+- The most-liked comment on Part 12 picks the series. Read that vote on Sun 27 Dec 13:00, then produce the winner's Part 1 for Mon 28 Dec 10:00 (same approval rule).
+- Part 12's caption and pinned comment should present both options clearly. Make it a hype moment: "You decide what I make next."
