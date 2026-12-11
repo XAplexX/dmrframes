@@ -44,3 +44,7 @@
 - Each check-in replies to EVERY new comment on Instagram and TikTok, using the Google Drive reply log with claim-before-reply.
 - Then the hourly task (:51) takes over, and it answers everything for the first 3 hours.
 - Also schedule a +7-minute check that the post actually went live.
+
+## WINDSOR CACHE NOTE (found 11 Dec)
+- Instagram comment reads can be hours old.
+- Filters do NOT bust the cache. The options argument does: read three times, with {"media_relationship":"owned"}, with {"media_relationship":["owned"]}, and with no options, then merge.
