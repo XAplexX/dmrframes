@@ -61,3 +61,15 @@
 - Mid-video re-hooks at the ~30–40 s drop-off point (Part 9 average watch was 0:35 of 1:32): on-screen "But that's not even the crazy part…", a quick flash-forward to the ending moment, or a "3 weeks later…" jump. Use 1–2 per video.
 - This is a TEST on Part 10 only. About 48 h after Part 10 posts, compare it with Part 9 at the same age: average watch time (Part 9 was 0:35), the share still watching at 35 s (TikTok retention), skip rate, and views.
 - Report the result to the creator and let them decide whether Parts 11+ keep the hooks. Do NOT add them to Part 11 unless the creator says yes.
+
+## TRIAL REELS (creator decided 12 Dec: fully automatic, 2/day, no approval, but send each one to the creator)
+- Task trig_01VJ2f1cLdhFcuT4Pbze8h6h runs at 13:17 and 19:17 Vienna. Each run posts the next clip from trials/queue.json (GitHub videos branch) as an Instagram Trial Reel via Windsor create_video_post with trial_params MANUAL. It logs "TRIAL <id>" in the Drive log folder before posting, and sends the creator a push with the watch link.
+- Clips are made by /home/claude/trials/make.sh: 15–30 s standalone moments from past parts, cut at line boundaries, with a new hook band for the first 3 s, a "FULL STORY · PART N ON MY PROFILE" strip, 1.03× speed and a 1.04 crop, so they're not duplicates.
+- Anti-flag rules:
+  - Max 2/day, and never repost a segment.
+  - Unique caption per clip with ≤4 hashtags.
+  - Synthesized audio only.
+  - MANUAL graduation (followers never get spammed).
+  - No engagement bait.
+- Refill: a batch of 14 = 1 week. The next batch is made Dec 18 (send_later), and each new part should add 2–3 clips to the queue.
+- If the creator dislikes a clip, delete it (Windsor delete_media) and drop that style.
