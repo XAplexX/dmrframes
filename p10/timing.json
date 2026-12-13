@@ -1,0 +1,482 @@
+{
+ "lines": {
+  "L1": {
+   "start": 0.0,
+   "end": 6.159,
+   "segs": [
+    {
+     "cap": "I told my dad",
+     "t0": 0.134,
+     "t1": 0.844
+    },
+    {
+     "cap": "*I'm from the future.*",
+     "t0": 0.864,
+     "t1": 2.236
+    },
+    {
+     "cap": "Then we went to meet",
+     "t0": 2.256,
+     "t1": 2.862
+    },
+    {
+     "cap": "the *only other*",
+     "t0": 2.882,
+     "t1": 3.662
+    },
+    {
+     "cap": "*time traveler.*",
+     "t0": 3.682,
+     "t1": 4.555
+    },
+    {
+     "cap": "And he told us",
+     "t0": 4.575,
+     "t1": 5.262
+    },
+    {
+     "cap": "*who sent me back.*",
+     "t0": 5.282,
+     "t1": 6.221
+    }
+   ]
+  },
+  "T1": {
+   "start": 6.409,
+   "end": 16.041,
+   "segs": [
+    {
+     "cap": "*February 2014.*",
+     "t0": 0.099,
+     "t1": 2.444
+    },
+    {
+     "cap": "I told Dad *everything.*",
+     "t0": 2.464,
+     "t1": 4.183
+    },
+    {
+     "cap": "The year *I came from.*",
+     "t0": 4.203,
+     "t1": 5.575
+    },
+    {
+     "cap": "How I *always knew.*",
+     "t0": 5.595,
+     "t1": 7.105
+    },
+    {
+     "cap": "He listened *for an hour,*",
+     "t0": 7.125,
+     "t1": 8.601
+    },
+    {
+     "cap": "*without saying a word.*",
+     "t0": 8.621,
+     "t1": 9.699
+    }
+   ]
+  },
+  "D1": {
+   "start": 16.241,
+   "end": 22.754,
+   "segs": [
+    {
+     "cap": "Then he said: *\"I knew.*",
+     "t0": 0.099,
+     "t1": 2.027
+    },
+    {
+     "cap": "*Since the Super Bowl.*",
+     "t0": 2.047,
+     "t1": 3.349
+    },
+    {
+     "cap": "I was just waiting",
+     "t0": 3.369,
+     "t1": 4.044
+    },
+    {
+     "cap": "*for you to tell me.\"*",
+     "t0": 4.064,
+     "t1": 5.157
+    },
+    {
+     "cap": "And he grabbed",
+     "t0": 5.177,
+     "t1": 5.714
+    },
+    {
+     "cap": "*his car keys.*",
+     "t0": 5.734,
+     "t1": 6.569
+    }
+   ]
+  },
+  "M1": {
+   "start": 23.004,
+   "end": 30.903,
+   "segs": [
+    {
+     "cap": "Danny's address was",
+     "t0": 0.03,
+     "t1": 0.879
+    },
+    {
+     "cap": "*a glass tower*",
+     "t0": 0.899,
+     "t1": 1.679
+    },
+    {
+     "cap": "in *San Francisco.*",
+     "t0": 1.699,
+     "t1": 3.001
+    },
+    {
+     "cap": "*Top floor.*",
+     "t0": 3.021,
+     "t1": 4.044
+    },
+    {
+     "cap": "He was *waiting for us.*",
+     "t0": 4.064,
+     "t1": 5.436
+    },
+    {
+     "cap": "And for the first time,",
+     "t0": 5.456,
+     "t1": 6.757
+    },
+    {
+     "cap": "*I saw his face.*",
+     "t0": 6.777,
+     "t1": 7.96
+    }
+   ]
+  },
+  "H1": {
+   "start": 31.203,
+   "end": 33.187,
+   "segs": [
+    {
+     "cap": "*But that's not even*",
+     "t0": 0.076,
+     "t1": 0.775
+    },
+    {
+     "cap": "*the crazy part.*",
+     "t0": 0.795,
+     "t1": 1.977
+    }
+   ]
+  },
+  "R1": {
+   "start": 33.337,
+   "end": 40.039,
+   "segs": [
+    {
+     "cap": "He said:",
+     "t0": 0.03,
+     "t1": 0.844
+    },
+    {
+     "cap": "*\"I'm not from 2026,*",
+     "t0": 0.864,
+     "t1": 2.375
+    },
+    {
+     "cap": "*Leo.*",
+     "t0": 2.395,
+     "t1": 3.175
+    },
+    {
+     "cap": "*I'm from 2041.*",
+     "t0": 3.195,
+     "t1": 4.879
+    },
+    {
+     "cap": "*Fifteen years*",
+     "t0": 4.899,
+     "t1": 5.853
+    },
+    {
+     "cap": "*after you left.\"*",
+     "t0": 5.873,
+     "t1": 6.777
+    }
+   ]
+  },
+  "F1": {
+   "start": 40.339,
+   "end": 48.308,
+   "segs": [
+    {
+     "cap": "*\"In 2041,*",
+     "t0": 0.03,
+     "t1": 1.54
+    },
+    {
+     "cap": "you're the *richest man alive.*",
+     "t0": 1.56,
+     "t1": 3.557
+    },
+    {
+     "cap": "Everything you build",
+     "t0": 3.577,
+     "t1": 4.462
+    },
+    {
+     "cap": "starts with *the money*",
+     "t0": 4.482,
+     "t1": 5.192
+    },
+    {
+     "cap": "*you're making right now.*",
+     "t0": 5.212,
+     "t1": 6.688
+    },
+    {
+     "cap": "Including *a machine.\"*",
+     "t0": 6.708,
+     "t1": 8.03
+    }
+   ]
+  },
+  "H2": {
+   "start": 48.558,
+   "end": 50.401,
+   "segs": [
+    {
+     "cap": "*So who sent me back?*",
+     "t0": 0.169,
+     "t1": 1.699
+    }
+   ]
+  },
+  "W1": {
+   "start": 50.551,
+   "end": 57.063,
+   "segs": [
+    {
+     "cap": "*\"You sent yourself back,* Leo.",
+     "t0": 0.03,
+     "t1": 2.027
+    },
+    {
+     "cap": "*The old you.*",
+     "t0": 2.047,
+     "t1": 3.279
+    },
+    {
+     "cap": "Then *he sent me,*",
+     "t0": 3.299,
+     "t1": 4.462
+    },
+    {
+     "cap": "to make sure",
+     "t0": 4.482,
+     "t1": 4.949
+    },
+    {
+     "cap": "you'd make *every choice right.\"*",
+     "t0": 4.969,
+     "t1": 6.569
+    }
+   ]
+  },
+  "X1": {
+   "start": 57.413,
+   "end": 63.145,
+   "segs": [
+    {
+     "cap": "Dad looked at me",
+     "t0": 0.169,
+     "t1": 0.983
+    },
+    {
+     "cap": "like he'd *never seen me before.*",
+     "t0": 1.003,
+     "t1": 3.036
+    },
+    {
+     "cap": "Then Danny slid",
+     "t0": 3.056,
+     "t1": 3.697
+    },
+    {
+     "cap": "*a small black box*",
+     "t0": 3.717,
+     "t1": 4.81
+    },
+    {
+     "cap": "across the table.",
+     "t0": 4.83,
+     "t1": 5.803
+    }
+   ]
+  },
+  "K1": {
+   "start": 63.395,
+   "end": 71.085,
+   "segs": [
+    {
+     "cap": "*\"Older you built this.*",
+     "t0": 0.099,
+     "t1": 1.818
+    },
+    {
+     "cap": "It *takes you home,*",
+     "t0": 1.838,
+     "t1": 3.001
+    },
+    {
+     "cap": "to *2026.*",
+     "t0": 3.021,
+     "t1": 4.531
+    },
+    {
+     "cap": "It works *once.*",
+     "t0": 4.551,
+     "t1": 5.783
+    },
+    {
+     "cap": "But first,",
+     "t0": 5.803,
+     "t1": 6.618
+    },
+    {
+     "cap": "*you have to trust me.\"*",
+     "t0": 6.638,
+     "t1": 7.751
+    }
+   ]
+  },
+  "Z1": {
+   "start": 71.385,
+   "end": 77.113,
+   "segs": [
+    {
+     "cap": "On the way out,",
+     "t0": 0.03,
+     "t1": 1.123
+    },
+    {
+     "cap": "*Dad grabbed my arm*",
+     "t0": 1.143,
+     "t1": 2.097
+    },
+    {
+     "cap": "and whispered:",
+     "t0": 2.117,
+     "t1": 3.07
+    },
+    {
+     "cap": "*\"Leo.*",
+     "t0": 3.09,
+     "t1": 4.044
+    },
+    {
+     "cap": "*I don't believe*",
+     "t0": 4.064,
+     "t1": 4.601
+    },
+    {
+     "cap": "*a word he said.\"*",
+     "t0": 4.621,
+     "t1": 5.803
+    }
+   ]
+  },
+  "V1": {
+   "start": 77.513,
+   "end": 85.268,
+   "segs": [
+    {
+     "cap": "So.",
+     "t0": 0.099,
+     "t1": 0.844
+    },
+    {
+     "cap": "A: *trust Danny.*",
+     "t0": 0.864,
+     "t1": 2.583
+    },
+    {
+     "cap": "B: *walk away with Dad.*",
+     "t0": 2.603,
+     "t1": 4.323
+    },
+    {
+     "cap": "Comment *A or B.*",
+     "t0": 4.343,
+     "t1": 5.679
+    },
+    {
+     "cap": "The most-liked comment",
+     "t0": 5.699,
+     "t1": 6.549
+    },
+    {
+     "cap": "decides *Part 11.*",
+     "t0": 6.569,
+     "t1": 7.821
+    }
+   ]
+  }
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   6.359
+  ],
+  "tell": [
+   6.359,
+   16.191
+  ],
+  "dad": [
+   16.191,
+   22.954
+  ],
+  "tower": [
+   22.954,
+   31.153
+  ],
+  "rh1": [
+   31.153,
+   33.287
+  ],
+  "reveal": [
+   33.287,
+   40.289
+  ],
+  "future": [
+   40.289,
+   48.508
+  ],
+  "rh2": [
+   48.508,
+   50.501
+  ],
+  "sent": [
+   50.501,
+   57.363
+  ],
+  "box": [
+   57.363,
+   63.345
+  ],
+  "offer": [
+   63.345,
+   71.335
+  ],
+  "whisper": [
+   71.335,
+   77.413
+  ],
+  "vote": [
+   77.413,
+   87.468
+  ]
+ },
+ "T": 87.468
+}

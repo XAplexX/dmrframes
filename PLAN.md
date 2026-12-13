@@ -73,3 +73,7 @@
   - No engagement bait.
 - Refill: a batch of 14 = 1 week. The next batch is made Dec 18 (send_later), and each new part should add 2–3 clips to the queue.
 - If the creator dislikes a clip, delete it (Windsor delete_media) and drop that style.
+
+## STATUS LOG
+- Part 10 approved 13 Dec, posts Mon 14 Dec 10:00. Its re-hooks are SPOKEN plus text (the creator prefers spoken).
+- Part 11 production: Wed 16 Dec 13:00, starting with the retention test result.

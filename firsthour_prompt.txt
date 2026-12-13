@@ -9,6 +9,7 @@ NEVER REPLY TO THE SAME COMMENT TWICE. The only source of truth is the reply log
 
 Steps:
 1. Windsor "instagram": get_data with fields media_id, timestamp, options {"media_relationship": "owned"}, date_preset "last_3dT" to find the newest Reel.
+   Ignore Trial Reel clips, whose captions start with a hook and contain "This is from Part". The main part's caption contains "(Part N of Back to 1986.".
    Windsor caches comments for hours; filters do NOT bust the cache, but options do. So read comments three times and merge the rows by comment_id:
    - (a) options {"media_relationship": "owned"};
    - (b) options {"media_relationship": ["owned"]};
