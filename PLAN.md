@@ -77,3 +77,7 @@
 ## STATUS LOG
 - Part 10 approved 13 Dec, posts Mon 14 Dec 10:00. Its re-hooks are SPOKEN plus text (the creator prefers spoken).
 - Part 11 production: Wed 16 Dec 13:00, starting with the retention test result.
+
+## 14 Dec updates
+- Trial reels CANCELLED by the creator (task trig_01VJ2f1cLdhFcuT4Pbze8h6h and the batch refill are disabled). Don't make or post trial reels.
+- Windsor fresh-data fix: pass options {"media_relationship":"owned","run":"<UTC YYYYMMDDHHmm>"}. The unique value forces a fresh read (cache_age {}). Every reply task uses this now.
