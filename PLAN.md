@@ -91,3 +91,11 @@
 - First-hour reply tasks for Part 11: 10:22 / 10:37 / 10:52 Vienna; live check 10:12.
 - 16 Dec 17:53 UPDATE: NO next-series vote. The creator picked the next series himself: the coma/currency story (crash, 3-month coma, money worth a million times less; fictional currency/country). Part 12 ends with a teaser for it, a follow sticky and a fun comment question instead of a vote. New series Part 1: produce Sun 27 Dec 13:00, post Mon 28 Dec 10:00.
 - 16 Dec 17:55 PREMISE CORRECTION (creator): during his 3-month coma, everything becomes 1,000,000x CHEAPER and everyone's balance shrinks by the same amount. ONLY HIS balance stayed the same, so he wakes up insanely rich. (Not "his money is worth less".)
+
+## COMA STORY (next series, creator's own idea; latest version 16 Dec 17:56, replaces earlier notes)
+- A guy crashes his car and wakes up after a 3-month coma.
+- He checks his bank balance and thinks nothing of it.
+- Then the hospital bill arrives: 1 cent. He's shocked and thinks they're joking.
+- He asks why it's so cheap. The hospital: "What do you mean? It's always been like that."
+- The world is now a million times cheaper (prices and everyone's money), and NOBODY remembers it ever being different. Only his balance stayed the same, so he's suddenly insanely rich. It's not a currency reform: reality itself changed while he was out.
+- Use a fictional currency and country. Built-in mystery for later parts: why does only he remember, and why was only his money untouched?
