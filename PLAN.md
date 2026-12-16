@@ -100,3 +100,4 @@
 - The world is now a million times cheaper (prices and everyone's money), and NOBODY remembers it ever being different. Only his balance stayed the same, so he's suddenly insanely rich. It's not a currency reform: reality itself changed while he was out.
 - Use a fictional currency and country. Built-in mystery for later parts: why does only he remember, and why was only his money untouched?
 - 16 Dec 18:45: 6-hour stats updates TURNED OFF at the creator's request (uses too much of his limit). Don't send stats updates unless he asks.
+- 16 Dec 18:45: comment replies switched from hourly to EVERY 4 HOURS (:51 past 0/4/8/12/16/20 Vienna) to save the creator's limit. First-hour replies (+15/+30/+45) after each new part stay.
