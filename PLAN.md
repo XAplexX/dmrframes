@@ -90,3 +90,4 @@
 - Trial reels: the 3 posted ones stay up (creator's choice). No new trial reels.
 - First-hour reply tasks for Part 11: 10:22 / 10:37 / 10:52 Vienna; live check 10:12.
 - 16 Dec 17:53 UPDATE: NO next-series vote. The creator picked the next series himself: the coma/currency story (crash, 3-month coma, money worth a million times less; fictional currency/country). Part 12 ends with a teaser for it, a follow sticky and a fun comment question instead of a vote. New series Part 1: produce Sun 27 Dec 13:00, post Mon 28 Dec 10:00.
+- 16 Dec 17:55 PREMISE CORRECTION (creator): during his 3-month coma, everything becomes 1,000,000x CHEAPER and everyone's balance shrinks by the same amount. ONLY HIS balance stayed the same, so he wakes up insanely rich. (Not "his money is worth less".)
