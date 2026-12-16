@@ -81,3 +81,11 @@
 ## 14 Dec updates
 - Trial reels CANCELLED by the creator (task trig_01VJ2f1cLdhFcuT4Pbze8h6h and the batch refill are disabled). Don't make or post trial reels.
 - Windsor fresh-data fix: pass options {"media_relationship":"owned","run":"<UTC YYYYMMDDHHmm>"}. The unique value forces a fresh read (cache_age {}). Every reply task uses this now.
+
+## 16 Dec updates
+- Part 11 approved and scheduled for Thu 17 Dec 10:00 (Metricool IG 471474704, TikTok 471474756). GitHub videos/part11/.
+- Spoken re-hooks REMOVED: the creator decided after the Part 10 test (no clear gain). Part 11 has none; Part 12 and future parts: no re-hooks unless the creator asks.
+- Part 11 vote: A = go home to 2026, B = stay in the past with Dad, forever. Part 12 = FINALE, production Sun 20 Dec 13:00 (reminder scheduled), posts Mon 21 Dec 10:00.
+- NEXT-SERIES VOTE in Part 12: A) "Back to 2010" vs B) the creator's own idea: a guy crashes his car, lies in a coma for 3 months, wakes up and the money is worth a million times less (fictional currency/country). It replaces "Texts from 2036". The creator can still change this before Sunday.
+- Trial reels: the 3 posted ones stay up (creator's choice). No new trial reels.
+- First-hour reply tasks for Part 11: 10:22 / 10:37 / 10:52 Vienna; live check 10:12.

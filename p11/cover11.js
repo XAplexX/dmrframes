@@ -1,0 +1,14 @@
+const { createCanvas, GlobalFonts } = require("@napi-rs/canvas");
+const fs = require("fs"); const F = "/home/claude/p11/fonts/";
+for (const w of ["400", "600", "700", "800"]) GlobalFonts.registerFromPath(F + `Poppins-${w}.ttf`, "Poppins");
+GlobalFonts.registerFromPath("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", "DejaVu Sans Mono");
+const K = require("./kit"); const { drawScene, TJ } = require("./scenes");
+const cv = createCanvas(1080, 1920), c = cv.getContext("2d");
+c.save(); drawScene(c, TJ.scenes.note[1] - 0.1); c.restore();
+c.fillStyle = "rgba(8,8,18,0.75)"; c.fillRect(0, 250, 1080, 220); c.textAlign = "center"; c.textBaseline = "middle"; c.lineJoin = "round";
+c.font = "800 70px Poppins"; c.fillStyle = "#fff"; c.fillText("A NOTE FROM", 540, 310); c.font = "800 80px Poppins"; c.fillStyle = "#ffd34a"; c.fillText("MY FUTURE SELF", 540, 405);
+c.textAlign = "center"; c.textBaseline = "middle"; c.font = "800 56px Poppins";
+const line = "…IT WAS ABOUT MY DAD"; const lw = c.measureText(line).width + 70;
+c.fillStyle = "rgba(200,40,50,0.95)"; K.rr(c, 540 - lw / 2, 1360, lw, 100, 24); c.fill(); c.fillStyle = "#fff"; c.fillText(line, 540, 1412);
+c.font = "bold 34px Poppins"; const pt = "BACK TO 1986 · PART 11"; const pw = c.measureText(pt).width + 56; K.rr(c, 540 - pw / 2, 1530, pw, 56, 28); c.fillStyle = "#3a2c4e"; c.fill(); c.fillStyle = "#fff"; c.fillText(pt, 540, 1559);
+fs.writeFileSync(process.argv[2], cv.toBuffer("image/png"));
