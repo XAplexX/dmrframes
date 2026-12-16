@@ -101,3 +101,4 @@
 - Use a fictional currency and country. Built-in mystery for later parts: why does only he remember, and why was only his money untouched?
 - 16 Dec 18:45: 6-hour stats updates TURNED OFF at the creator's request (uses too much of his limit). Don't send stats updates unless he asks.
 - 16 Dec 18:45: comment replies switched from hourly to EVERY 4 HOURS (:51 past 0/4/8/12/16/20 Vienna) to save the creator's limit. First-hour replies (+15/+30/+45) after each new part stay.
+- 16 Dec 18:47: first-hour replies changed to EVERY 30 MIN: +30 and +60 after a part goes live (Part 11: 10:37 and 11:07 Vienna). No +15/+45 runs anymore.
