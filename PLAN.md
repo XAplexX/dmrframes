@@ -89,3 +89,4 @@
 - NEXT-SERIES VOTE in Part 12: A) "Back to 2010" vs B) the creator's own idea: a guy crashes his car, lies in a coma for 3 months, wakes up and the money is worth a million times less (fictional currency/country). It replaces "Texts from 2036". The creator can still change this before Sunday.
 - Trial reels: the 3 posted ones stay up (creator's choice). No new trial reels.
 - First-hour reply tasks for Part 11: 10:22 / 10:37 / 10:52 Vienna; live check 10:12.
+- 16 Dec 17:53 UPDATE: NO next-series vote. The creator picked the next series himself: the coma/currency story (crash, 3-month coma, money worth a million times less; fictional currency/country). Part 12 ends with a teaser for it, a follow sticky and a fun comment question instead of a vote. New series Part 1: produce Sun 27 Dec 13:00, post Mon 28 Dec 10:00.
