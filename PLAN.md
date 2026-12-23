@@ -102,3 +102,11 @@
 - 16 Dec 18:45: 6-hour stats updates TURNED OFF at the creator's request (uses too much of his limit). Don't send stats updates unless he asks.
 - 16 Dec 18:45: comment replies switched from hourly to EVERY 4 HOURS (:51 past 0/4/8/12/16/20 Vienna) to save the creator's limit. First-hour replies (+15/+30/+45) after each new part stay.
 - 16 Dec 18:47: first-hour replies changed to EVERY 30 MIN: +30 and +60 after a part goes live (Part 11: 10:37 and 11:07 Vienna). No +15/+45 runs anymore.
+
+## 23 Dec: NEW SERIES "3 MONTHS ASLEEP" STARTED
+- Finale (Part 12) posted Mon 21 Dec: IG 2,117 views / 0 comments after 2 days (no vote = no comments).
+- Reply tasks failed 21–23 Dec: Claude usage limit reached.
+- Part 1 of "3 Months Asleep" made on 23 Dec at the user's request ("do it now"), posted Wed 23 Dec 12:03 right after approval (Metricool IG 482147504, TikTok 482147546; GitHub videos/ma1/). Pipeline in /home/claude/n1.
+- User feedback on the first draft: "I want more story, better graphics, not that blank/pale" → v2 has detailed colorful scenes (hospital room, apartment, rainy road, street, night building, TV news) and extra beats. KEEP THIS STANDARD.
+- Characters: Max (broke, 4,200 balance), the nurse, the old man who remembers. No currency name.
+- Part 2: produce Sun 27 Dec 13:00, post Mon 28 Dec 10:00. Rhythm Mon/Thu 10:00. No voting.
