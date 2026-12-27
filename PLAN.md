@@ -110,3 +110,4 @@
 - User feedback on the first draft: "I want more story, better graphics, not that blank/pale" → v2 has detailed colorful scenes (hospital room, apartment, rainy road, street, night building, TV news) and extra beats. KEEP THIS STANDARD.
 - Characters: Max (broke, 4,200 balance), the nurse, the old man who remembers. No currency name.
 - Part 2: produce Sun 27 Dec 13:00, post Mon 28 Dec 10:00. Rhythm Mon/Thu 10:00. No voting.
+- 27 Dec: Part 2 made (75 s; Walter was the first, "they" took his money, Max's spree, threat text, black car). Approved; scheduled Mon 28 Dec 10:00 (Metricool IG 488093754, TikTok 488093779; GitHub videos/ma2/). Pipeline /home/claude/n2. First-hour replies 10:37/11:07. Part 3: produce Wed 30 Dec 13:00, post Thu 31 Dec 10:00.
