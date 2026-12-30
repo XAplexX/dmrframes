@@ -1,0 +1,452 @@
+{
+ "lines": {
+  "H1": {
+   "start": 0.0,
+   "end": 4.351,
+   "segs": [
+    {
+     "cap": "Two men in grey suits",
+     "t0": 0.03,
+     "t1": 1.262
+    },
+    {
+     "cap": "got out of *the black car.*",
+     "t0": 1.282,
+     "t1": 2.653
+    },
+    {
+     "cap": "And they walked",
+     "t0": 2.673,
+     "t1": 3.21
+    },
+    {
+     "cap": "*straight to my door.*",
+     "t0": 3.23,
+     "t1": 4.412
+    }
+   ]
+  },
+  "X1": {
+   "start": 4.701,
+   "end": 9.252,
+   "segs": [
+    {
+     "cap": "I watched them",
+     "t0": 0.169,
+     "t1": 0.844
+    },
+    {
+     "cap": "from my window.",
+     "t0": 0.864,
+     "t1": 2.097
+    },
+    {
+     "cap": "Then one of them",
+     "t0": 2.117,
+     "t1": 2.653
+    },
+    {
+     "cap": "*looked up.*",
+     "t0": 2.673,
+     "t1": 3.627
+    },
+    {
+     "cap": "*Right at me.*",
+     "t0": 3.647,
+     "t1": 4.551
+    }
+   ]
+  },
+  "A1": {
+   "start": 9.702,
+   "end": 14.399,
+   "segs": [
+    {
+     "cap": "I ran down the back stairs,",
+     "t0": 0.076,
+     "t1": 1.401
+    },
+    {
+     "cap": "jumped into my new car,",
+     "t0": 1.421,
+     "t1": 2.514
+    },
+    {
+     "cap": "and drove to",
+     "t0": 2.534,
+     "t1": 3.036
+    },
+    {
+     "cap": "*the only person*",
+     "t0": 3.056,
+     "t1": 3.801
+    },
+    {
+     "cap": "*who'd believe me.*",
+     "t0": 3.821,
+     "t1": 4.551
+    }
+   ]
+  },
+  "R1": {
+   "start": 14.749,
+   "end": 21.463,
+   "segs": [
+    {
+     "cap": "In my mirror,",
+     "t0": 0.03,
+     "t1": 1.088
+    },
+    {
+     "cap": "*the black car*",
+     "t0": 1.108,
+     "t1": 1.783
+    },
+    {
+     "cap": "was right behind me.",
+     "t0": 1.803,
+     "t1": 3.279
+    },
+    {
+     "cap": "Then it just turned off.",
+     "t0": 3.299,
+     "t1": 4.81
+    },
+    {
+     "cap": "Like they already knew",
+     "t0": 4.83,
+     "t1": 5.783
+    },
+    {
+     "cap": "*where I was going.*",
+     "t0": 5.803,
+     "t1": 6.777
+    }
+   ]
+  },
+  "B1": {
+   "start": 21.913,
+   "end": 27.091,
+   "segs": [
+    {
+     "cap": "Walter opened the door",
+     "t0": 0.099,
+     "t1": 1.227
+    },
+    {
+     "cap": "before I even knocked.",
+     "t0": 1.247,
+     "t1": 2.723
+    },
+    {
+     "cap": "He just said:",
+     "t0": 2.743,
+     "t1": 3.766
+    },
+    {
+     "cap": "*\"You spent it,*",
+     "t0": 3.786,
+     "t1": 4.601
+    },
+    {
+     "cap": "*didn't you?\"*",
+     "t0": 4.621,
+     "t1": 5.247
+    }
+   ]
+  },
+  "Y1": {
+   "start": 27.541,
+   "end": 32.726,
+   "segs": [
+    {
+     "cap": "Inside, every wall",
+     "t0": 0.099,
+     "t1": 1.679
+    },
+    {
+     "cap": "*was covered in*",
+     "t0": 1.699,
+     "t1": 2.444
+    },
+    {
+     "cap": "*newspaper clippings.*",
+     "t0": 2.464,
+     "t1": 3.905
+    },
+    {
+     "cap": "*30 years of them.*",
+     "t0": 3.925,
+     "t1": 5.247
+    }
+   ]
+  },
+  "C1": {
+   "start": 33.076,
+   "end": 39.367,
+   "segs": [
+    {
+     "cap": "Then he showed me",
+     "t0": 0.099,
+     "t1": 0.81
+    },
+    {
+     "cap": "*an old newspaper*",
+     "t0": 0.83,
+     "t1": 1.749
+    },
+    {
+     "cap": "from 30 years ago.",
+     "t0": 1.769,
+     "t1": 3.453
+    },
+    {
+     "cap": "In the photo,",
+     "t0": 3.473,
+     "t1": 4.427
+    },
+    {
+     "cap": "*the same two men*",
+     "t0": 4.447,
+     "t1": 5.297
+    },
+    {
+     "cap": "*in grey suits.*",
+     "t0": 5.317,
+     "t1": 6.36
+    }
+   ]
+  },
+  "D1": {
+   "start": 39.717,
+   "end": 41.909,
+   "segs": [
+    {
+     "cap": "*They hadn't aged*",
+     "t0": 0.169,
+     "t1": 0.983
+    },
+    {
+     "cap": "*a single day.*",
+     "t0": 1.003,
+     "t1": 2.256
+    }
+   ]
+  },
+  "E1": {
+   "start": 42.459,
+   "end": 48.271,
+   "segs": [
+    {
+     "cap": "I asked him",
+     "t0": 0.099,
+     "t1": 0.636
+    },
+    {
+     "cap": "how he lost everything.",
+     "t0": 0.656,
+     "t1": 2.375
+    },
+    {
+     "cap": "He said:",
+     "t0": 2.395,
+     "t1": 3.279
+    },
+    {
+     "cap": "*\"I didn't lose it.*",
+     "t0": 3.299,
+     "t1": 4.531
+    },
+    {
+     "cap": "*They put me back to sleep.\"*",
+     "t0": 4.551,
+     "t1": 5.873
+    }
+   ]
+  },
+  "F1": {
+   "start": 48.721,
+   "end": 57.174,
+   "segs": [
+    {
+     "cap": "He woke up *rich at 30.*",
+     "t0": 0.099,
+     "t1": 2.305
+    },
+    {
+     "cap": "Then they put him",
+     "t0": 2.325,
+     "t1": 2.966
+    },
+    {
+     "cap": "*back to sleep.*",
+     "t0": 2.986,
+     "t1": 4.183
+    },
+    {
+     "cap": "When he woke up again,",
+     "t0": 4.203,
+     "t1": 5.436
+    },
+    {
+     "cap": "*he was 60.*",
+     "t0": 5.456,
+     "t1": 6.966
+    },
+    {
+     "cap": "*Everyone he loved was gone.*",
+     "t0": 6.986,
+     "t1": 8.517
+    }
+   ]
+  },
+  "Z1": {
+   "start": 57.624,
+   "end": 62.178,
+   "segs": [
+    {
+     "cap": "Then he said something",
+     "t0": 0.099,
+     "t1": 0.983
+    },
+    {
+     "cap": "I'll never forget:",
+     "t0": 1.003,
+     "t1": 2.549
+    },
+    {
+     "cap": "*\"They can't take*",
+     "t0": 2.569,
+     "t1": 3.349
+    },
+    {
+     "cap": "*what you don't have.\"*",
+     "t0": 3.369,
+     "t1": 4.551
+    }
+   ]
+  },
+  "G1": {
+   "start": 62.728,
+   "end": 67.074,
+   "segs": [
+    {
+     "cap": "Then he looked at the clock",
+     "t0": 0.099,
+     "t1": 1.331
+    },
+    {
+     "cap": "and whispered:",
+     "t0": 1.351,
+     "t1": 2.514
+    },
+    {
+     "cap": "*\"They always come*",
+     "t0": 2.534,
+     "t1": 3.418
+    },
+    {
+     "cap": "*at midnight.\"*",
+     "t0": 3.438,
+     "t1": 4.343
+    }
+   ]
+  },
+  "K1": {
+   "start": 67.524,
+   "end": 71.314,
+   "segs": [
+    {
+     "cap": "*It was 11:59.*",
+     "t0": 0.03,
+     "t1": 1.818
+    },
+    {
+     "cap": "And someone",
+     "t0": 1.838,
+     "t1": 2.375
+    },
+    {
+     "cap": "*was knocking*",
+     "t0": 2.395,
+     "t1": 2.931
+    },
+    {
+     "cap": "*on the door.*",
+     "t0": 2.951,
+     "t1": 3.786
+    }
+   ]
+  },
+  "M1": {
+   "start": 72.064,
+   "end": 73.417,
+   "segs": [
+    {
+     "cap": "*Follow for part 4.*",
+     "t0": 0.03,
+     "t1": 1.351
+    }
+   ]
+  }
+ },
+ "scenes": {
+  "hook": [
+   0.0,
+   4.651
+  ],
+  "window": [
+   4.651,
+   9.652
+  ],
+  "run": [
+   9.652,
+   14.699
+  ],
+  "mirror": [
+   14.699,
+   21.863
+  ],
+  "door": [
+   21.863,
+   27.491
+  ],
+  "walls": [
+   27.491,
+   33.026
+  ],
+  "paper": [
+   33.026,
+   39.667
+  ],
+  "noage": [
+   39.667,
+   42.409
+  ],
+  "sleep": [
+   42.409,
+   48.671
+  ],
+  "years": [
+   48.671,
+   57.574
+  ],
+  "cant": [
+   57.574,
+   62.678
+  ],
+  "clock": [
+   62.678,
+   67.474
+  ],
+  "knock": [
+   67.474,
+   72.014
+  ],
+  "follow": [
+   72.014,
+   75.217
+  ]
+ },
+ "T": 75.217
+}
